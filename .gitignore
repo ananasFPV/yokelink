@@ -1,0 +1,5 @@
+__pycache__/
+out/mesh/
+.pio/
+*.o
+firmware/test/t
